@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_compound_int",
+  "source_file": "Chp_8/CompoundInt.sas",
+  "source_blob_sha": "3ee3f3c1e49fa954006fe892f78e87a0683663e0",
+  "source_commit": "e8b92cce23ba492e12cee7d49979899f874b2e59",
+  "tier": "real_data",
+  "notes": "DO UNTIL loop computing compound interest on yearly $1000 deposits until total >= $30000; self-contained"
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t006_questionnaire",
+  "source_file": "CHP13/Questionaire.sas",
+  "source_blob_sha": "738f500885a7e5f4192daafd9221f77266b99dea",
+  "source_commit": "e8b92cce23ba492e12cee7d49979899f874b2e59",
+  "tier": "real_data",
+  "notes": "LARGEST/SMALLEST functions, N() count, MEAN of top-3, arrays Q1-Q20; inline DATALINES; fixed typo in TITLE semicolon"
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t004_monthly_sales",
+  "source_file": "Chp_8/MonthlySales.sas",
+  "source_blob_sha": "900921701f7c1355110a4a9e49a7517ef8e34df0",
+  "source_commit": "e8b92cce23ba492e12cee7d49979899f874b2e59",
+  "tier": "real_data",
+  "notes": "RETAIN + running sum of monthly sales; double-at-sign input; inline DATALINES; 12 months"
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T15:17:50Z",
+  "_captured_run_id": "r_019ebc62db5d74739b7b75f0ff86791e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA Dates",
+    "NOTE: Read 3 rows from DATALINES.",
+    "NOTE: PROC PRINT completed: 3 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

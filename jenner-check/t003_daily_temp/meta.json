@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_daily_temp",
+  "source_file": "Chp_8/DailyTemp.sas",
+  "source_blob_sha": "03406d0229d206cceb9a028b8f67fe72c859e444",
+  "source_commit": "e8b92cce23ba492e12cee7d49979899f874b2e59",
+  "tier": "real_data",
+  "notes": "Nested DO loops reading 24 hourly temps for two cities (Dallas/Austin); trailing-at-sign input; inline DATALINES"
+}

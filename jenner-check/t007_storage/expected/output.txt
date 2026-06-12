@@ -1,0 +1,7 @@
+                                             Lengths of Character Variables                                             
+
+
+  Obs  L_A  L_B  L_NAME  L_AANDB  L_CAT  L_MATCH  L_SUBSTRING
+-----  ---  ---  ------  -------  -----  -------  -----------
+    1    0    0       9        0      0        3            2
+

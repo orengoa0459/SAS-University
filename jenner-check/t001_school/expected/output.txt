@@ -1,0 +1,12 @@
+                                                Listing of School Grades                                                
+
+
+  Obs  AGE  QUIZ  MIDTERM  FINAL  GRADE  QUIZGRADE  COURSEGRADE
+-----  ---  ----  -------  -----  -----  ---------  -----------
+    1   12  A          92     95      6         95         94.1
+    2   12  B          88     88      6         85         87.4
+    3   13  C          78     75      9         75         75.9
+    4   13  A          92     93      9         95         93.1
+    5   12  F          55     62      6         65         60.5
+    6   13  B          88      8      9         85         47.4
+

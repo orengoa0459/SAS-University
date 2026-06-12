@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_dates",
+  "source_file": "Chp 9/Dates.sas",
+  "source_blob_sha": "94abba03e129295da4d4e4b12a35a77857d9d827",
+  "source_commit": "e8b92cce23ba492e12cee7d49979899f874b2e59",
+  "tier": "real_data",
+  "notes": "MMDDYY10./DATE9. formatted input; YRDIF age computation; inline DATALINES; PROC PRINT with DATE9 format"
+}

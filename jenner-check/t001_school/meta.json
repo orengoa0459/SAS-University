@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_school",
+  "source_file": "Chp_7/School.sas",
+  "source_blob_sha": "a034e61161854e51720866dd68111bc645559cdc",
+  "source_commit": "e8b92cce23ba492e12cee7d49979899f874b2e59",
+  "tier": "real_data",
+  "notes": "DATA step with IF/ELSE for grade/quiz computation; inline DATALINES; PROC PRINT \u2014 no edits needed"
+}

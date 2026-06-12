@@ -1,0 +1,15 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA Storage
+
+
+NOTE: Wrote Storage (1 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Lengths of Character Variables.
+NOTE: PROC PRINT data=Storage
+
+NOTE: PROC PRINT completed: 1 observations printed, 7 variables

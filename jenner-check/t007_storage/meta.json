@@ -1,0 +1,8 @@
+{
+  "bundle": "t007_storage",
+  "source_file": "CHP12/StorageQ1.sas",
+  "source_blob_sha": "146e52ff121970013ebf4f128b1e6c02a412b17f",
+  "source_commit": "e8b92cce23ba492e12cee7d49979899f874b2e59",
+  "tier": "real_data",
+  "notes": "LENGTHC character-storage function; CATS/SUBSTR/||; VAR prefix list replaced with explicit names due to known Jenner gap (test 403138)"
+}
